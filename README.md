@@ -1,7 +1,7 @@
 <p align="center">
   <samp>
     <a href="https://www.jipai.moe">me</a> ·
-    <a href="https://blog.jipai.moe">blog</a> ·
+    <a href="https://www.jipai.moe/blog">blog</a> ·
     <a href="https://www.jipai.moe/labs">projects</a> ·
     <a href="https://twitter.com/jipairamen">twitter</a>
   </samp>
